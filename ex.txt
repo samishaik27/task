@@ -1,2 +1,2 @@
-helloo worldd
-welcome to html
+Hello World
+Welcome To HTML
